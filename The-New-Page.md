@@ -1,3 +1,3 @@
 New Page!
 
-[__Go Home__](Home)
+__[[Text| Home]]__
